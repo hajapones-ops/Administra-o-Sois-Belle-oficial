@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Sois Belle - Agendamentos</title>
+    <style>
+        body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background-color: #C4185A; }
+        /* A mágica acontece aqui: o height de 105% e o margin-bottom escondem o rodapé */
+        iframe {
+            width: 100%;
+            height: 105%; 
+            border: none;
+            margin-bottom: -50px; 
+        }
+    </style>
+</head>
+<body>
+    <iframe src="https://sois-belle-app.base44.app" allow="geolocation; microphone; camera"></iframe>
+</body>
+</html>
